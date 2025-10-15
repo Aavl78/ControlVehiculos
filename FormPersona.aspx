@@ -26,9 +26,9 @@
         <asp:CommandField ShowEditButton="True" ControlStyle-CssClass="btn btn-primary" />
         <asp:BoundField DataField="ID" HeaderText="ID" Visible="False" ReadOnly="True" SortExpression="ID" />
         <asp:BoundField DataField="Nombre" HeaderText="Nombre" SortExpression="Nombre" />
-        <asp:BoundField DataField="Apellido" HeaderText="Apellido" SortExpression="Apellido" />
-        <asp:BoundField DataField="Edad" HeaderText="Edad" SortExpression="Edad" />
-        <asp:CommandField ShowDeleteButton="True" ControlStyle-CssClass="btn btn-danger" />
+        <asp:BoundField DataField="Apellido1" HeaderText="Primer Apellido" SortExpression="Apellido1" />
+        <asp:BoundField DataField="Apellido2" HeaderText="Segundo Apellido" SortExpression="Apellido2" />
+               <asp:CommandField ShowDeleteButton="True" ControlStyle-CssClass="btn btn-danger" />
     </Columns>
 </asp:GridView>
 <asp:SqlDataSource ID="SqlDataSource1" runat="server" ConnectionString="<%$ ConnectionStrings:II46ConnectionString %>" ProviderName="<%$ ConnectionStrings:II46ConnectionString.ProviderName %>" SelectCommand="SELECT * FROM [Persona]"></asp:SqlDataSource>
